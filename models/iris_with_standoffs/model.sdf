@@ -181,8 +181,8 @@
         <gz_frame_id>imu_link</gz_frame_id>
         <pose degrees="true">0 0 0 180 0 0</pose>
         <always_on>1</always_on>
-        <update_rate>1000.0</update_rate>
-      </sensor>
+        <update_rate>200.0</update_rate>
+      </sensor>                      
     </link>
     <joint name='imu_joint' type='revolute'>
       <child>imu_link</child>

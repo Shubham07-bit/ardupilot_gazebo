@@ -2,6 +2,11 @@
 FRAME_CLASS	     1
 FRAME_TYPE	     1
 
+# Home location - matches navi_mumbai.tif coordinates
+# Latitude: 19.082477°, Longitude: 73.014807°
+HOME_LAT         190824770
+HOME_LON         730148070
+
 # Match servo out for motors
 MOT_PWM_MIN      1100
 MOT_PWM_MAX      1900
